@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, Twitter } from "lucide-react";
+import { Mail } from "lucide-react";
+import { Github, Linkedin, Twitter } from "./BrandIcons";
 
 const skills = ["Ruby", "JavaScript", "Python", "AWS", "GCP", "DevOps"];
 
